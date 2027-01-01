@@ -25,9 +25,13 @@
 body {
   background: var(--color-surface);
   color: var(--color-text);
+  font-family: "Manrope", sans-serif;
 }
 
 button {
+  font-family: inherit;
+  font-weight: 500;
+  letter-spacing: -0.004em;
   color: var(--color-on-action);
   padding: 16px;
   border-radius: 8px;
@@ -61,4 +65,10 @@ button:disabled {
 
 .button-small {
   padding: 8px;
+}
+
+.button-row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
 }
