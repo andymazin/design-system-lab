@@ -1,19 +1,27 @@
+:root {
+  --color-action: #1f39ff;
+  --color-action-hover: #3a51ff;
+  --color-action-active: #5568ff;
+  --color-highlight: #c8cfff;
+  --color-on-action: #fefeff;
+}
+
 button {
-  background: #1f39ff;
-  color: #fefeff;
+  color: var(--color-on-action);
   padding: 16px;
   border-radius: 8px;
   font-size: 16px;
   line-height: 24px;
   border: none;
+  background: var(--color-action);
 }
 
 button:hover {
-  background: #3a51ff;
-  box-shadow: 0 0 0 2px #c8cfff;
+  background: var(--color-action-hover);
+  box-shadow: 0 0 0 2px var(--color-highlight);
 }
 
 button:active {
-  background: #5568ff;
-  box-shadow: 0 0 0 2px #c8cfff;
+  background: var(--color-action-active);
+  box-shadow: 0 0 0 2px var(--color-highlight);
 }
