@@ -2,4 +2,8 @@ button {
   background: #1f39ff;
   color: #fefeff;
   padding: 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  border: none;
 }
