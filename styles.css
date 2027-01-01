@@ -7,7 +7,8 @@
   --color-focus: #1d35e4;
   --color-highlight: #c8cfff;
   --color-on-action: #fefeff;
-  
+  --color-action-disabled: #e0e1e2;
+  --color-on-action-disabled: #fefeff;
 }
 
 [data-theme="dark"] {
@@ -17,6 +18,8 @@
   --color-action-active: #1c30c8;
   --color-focus: #3a51ff;
   --color-highlight: #151e51;
+  --color-action-disabled: #4d4f53;
+  --color-on-action-disabled: #12151a;
 }
 
 body {
@@ -47,4 +50,11 @@ button:active {
 button:focus-visible {
   outline: 2px solid var(--color-focus);
   outline-offset: 2px;
+}
+
+button:disabled {
+  background: var(--color-action-disabled);
+  color: var(--color-on-action-disabled);
+  box-shadow: none;
+  cursor: not-allowed;
 }
